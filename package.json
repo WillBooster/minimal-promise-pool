@@ -55,7 +55,7 @@
     "@types/bun": "1.5.0",
     "@types/node": "26.6.12",
     "@willbooster/oxlint-config": "1.4.9",
-    "@willbooster/wb": "24.6.0",
+    "@willbooster/wb": "25.1.2",
     "build-ts": "21.0.47",
     "lefthook": "2.3.2",
     "oxlint": "1.98.0",
